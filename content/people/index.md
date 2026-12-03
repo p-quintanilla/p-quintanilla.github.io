@@ -31,6 +31,18 @@ sections:
 
   - block: people
     content:
+      title: Current MSc Students
+      user_groups:
+        - Current MSc Students
+      sort_by: Params.last_name
+      sort_ascending: true
+    design:
+      show_interests: false
+      show_role: true
+      show_social: true
+
+  - block: people
+    content:
       title: Visiting Students and Researchers
       user_groups:
         - Visiting Students and Researchers
