@@ -11,7 +11,7 @@ sections:
           content: |
             <div class="loops-intro">
             <img class="loops-intro-logo" src="/media/logo_orange.png" alt="LOOPS">
-            <h1 class="loops-intro-name" aria-label="Learning-based Optimisation Of Process &amp; Systems"><span aria-hidden="true"><span class="loops-initial">L</span>earning-based <span class="loops-initial">O</span>ptimisation <span class="loops-initial">O</span>f <span class="loops-initial">P</span>rocess &amp; <span class="loops-initial">S</span>ystems</span></h1>
+            <h1 class="loops-intro-name" aria-label="Learning-based Optimisation Of Processes &amp; Systems"><span aria-hidden="true"><span class="loops-initial">L</span>earning-based <span class="loops-initial">O</span>ptimisation <span class="loops-initial">O</span>f <span class="loops-initial">P</span>rocesses &amp; <span class="loops-initial">S</span>ystems</span></h1>
             <p class="loops-intro-mission">We combine machine learning with process knowledge to model, optimise and control complex systems.</p>
             <p class="loops-intro-affiliation">UCL Department of Chemical Engineering</p>
             </div>
@@ -88,7 +88,7 @@ sections:
             </p>
           </div>
           <div style="flex:3; min-width:260px;">
-            <p>We are the <strong>LOOPS research group</strong> — Learning-based Optimisation Of Process &amp; Systems — based in the Department of Chemical Engineering at <a href="https://www.ucl.ac.uk">UCL</a>, and part of the <a href="https://www.imperial.ac.uk/process-systems-engineering/">Sargent Centre for Process Systems Engineering</a>. We develop machine learning, optimisation and control methods for processes and physical systems. Current projects include hierarchical MPC–RL control, LLM-guided symbolic regression, physics-based modelling for froth flotation control, stochastic MPC, and more.</p>
+            <p>We are the <strong>LOOPS research group</strong> — Learning-based Optimisation Of Processes &amp; Systems — based in the Department of Chemical Engineering at <a href="https://www.ucl.ac.uk">UCL</a>, and part of the <a href="https://www.imperial.ac.uk/process-systems-engineering/">Sargent Centre for Process Systems Engineering</a>. We develop machine learning, optimisation and control methods for processes and physical systems. Current projects include hierarchical MPC–RL control, LLM-guided symbolic regression, physics-based modelling for froth flotation control, stochastic MPC, and more.</p>
           </div>
         </div>
     design:
