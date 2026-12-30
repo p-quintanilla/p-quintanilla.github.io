@@ -39,7 +39,7 @@ bg.paste(logo, ((W - logo_w) // 2, 150), logo)
 
 draw = ImageDraw.Draw(bg)
 y = 150 + logo.height + 45
-draw.text((W / 2, y), "Learning and Optimisation Of Process Systems",
+draw.text((W / 2, y), "Learning-based Optimisation Of Process & Systems",
           font=font("cmunsx.ttf", 46), fill="white", anchor="ma")
 draw.text((W / 2, y + 68), "UCL Department of Chemical Engineering",
           font=font("cmunss.ttf", 34), fill=(220, 220, 230), anchor="ma")

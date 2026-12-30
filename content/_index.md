@@ -9,15 +9,18 @@ sections:
       slides:
         - title: ''
           content: |
-            <img src="/media/logo_orange.png" alt="LOOPS" style="max-width:460px;width:80%;height:auto;margin:0 auto 1.2rem;display:block;filter:drop-shadow(0 4px 24px rgba(0,0,0,0.6));">
-            <p style="font-size:clamp(1.75rem,3vw,2rem);color:#ffffff;font-weight:600;margin:0 0 0.4rem;text-shadow:0 2px 12px rgba(0,0,0,0.6);">Learning and Optimisation Of Process Systems</p>
-            <p style="font-size:clamp(1.1rem,2vw,1.4rem);color:#ffffff;font-weight:400;margin:0;text-shadow:0 2px 8px rgba(0,0,0,0.5);">UCL Department of Chemical Engineering</p>
+            <div class="loops-intro">
+            <img class="loops-intro-logo" src="/media/logo_orange.png" alt="LOOPS">
+            <h1 class="loops-intro-name" aria-label="Learning-based Optimisation Of Process &amp; Systems"><span aria-hidden="true"><span class="loops-initial">L</span>earning-based <span class="loops-initial">O</span>ptimisation <span class="loops-initial">O</span>f <span class="loops-initial">P</span>rocess &amp; <span class="loops-initial">S</span>ystems</span></h1>
+            <p class="loops-intro-mission">We combine machine learning with process knowledge to model, optimise and control complex systems.</p>
+            <p class="loops-intro-affiliation">UCL Department of Chemical Engineering</p>
+            </div>
           align: center
           background:
             image:
               filename: ucl-building.jpg
               filters:
-                brightness: 0.4
+                brightness: 0.22
             position: center
             color: '#2d2050'
           link:
@@ -85,7 +88,7 @@ sections:
             </p>
           </div>
           <div style="flex:3; min-width:260px;">
-            <p>We are the <strong>LOOPS research group</strong> — Learning and Optimisation Of Process Systems — based in the Department of Chemical Engineering at <a href="https://www.ucl.ac.uk">UCL</a>, and part of the <a href="https://www.imperial.ac.uk/process-systems-engineering/">Sargent Centre for Process Systems Engineering</a>. We develop machine learning, optimisation and control methods for processes and physical systems. Current projects include hierarchical MPC–RL control, LLM-guided symbolic regression, physics-based modelling for froth flotation control, stochastic MPC, and more.</p>
+            <p>We are the <strong>LOOPS research group</strong> — Learning-based Optimisation Of Process &amp; Systems — based in the Department of Chemical Engineering at <a href="https://www.ucl.ac.uk">UCL</a>, and part of the <a href="https://www.imperial.ac.uk/process-systems-engineering/">Sargent Centre for Process Systems Engineering</a>. We develop machine learning, optimisation and control methods for processes and physical systems. Current projects include hierarchical MPC–RL control, LLM-guided symbolic regression, physics-based modelling for froth flotation control, stochastic MPC, and more.</p>
           </div>
         </div>
     design:

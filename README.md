@@ -1,6 +1,6 @@
 # LOOPS Research Group website
 
-Website of the LOOPS research group (Learning and Optimisation Of Process Systems), UCL Department of Chemical Engineering, led by Dr Paulina Quintanilla.
+Website of the LOOPS research group (Learning-based Optimisation Of Process & Systems), UCL Department of Chemical Engineering, led by Dr Paulina Quintanilla.
 
 Built with [Hugo](https://gohugo.io) and the [Hugo Blox](https://docs.hugoblox.com/) research group theme, and deployed with Netlify.
 
